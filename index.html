@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio | UX/UI e Front-end</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"rel="stylesheet"/>    
+    <link rel="stylesheet" href="style.css" />
+    
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastify-js/1.12.0/toastify-js.min.js"></script>
+
+    <script src="https://unpkg.com/phosphor-icons"></script>
+    <script src="https://kit.fontawesome.com/8f96752d6a.js" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+  </head>
+  <body>
+    <div id="google_translate_element" style="display:none"></div>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <a href="#inicio" class="brand" translate="no">Luana <span>Oliveira</span></a>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="inicio">Início</a></li>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+       <div class="language-switcher notranslate" translate="no">
+      <button id= "language-toggle" class="lang-btn notranslate" translate="no" data-label="EN"></button>
+</div>
+
+         <!-- BOTÃO -->
+  <button class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="section section-white">
+        <div class="container hero">
+          <div class="hero-text">
+            <p class="eyebrow">UX/UI Designer & Front-end Developer</p>
+            <h1>Olá, Sou <span translate="no"> Luana</span></h1>
+            <p>
+            Do design ao desenvolvimento,
+            dando vida <br> a ideias e criando experiências digitais.
+            </p>
+ <div class="hero-actions">
+
+  <div class="social-icons">
+    <a href="https://www.linkedin.com/in/luuanaoliveira/" aria-label="LinkedIn" target="_blank">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+
+    <a href="https://github.com/luuaoliveira" aria-label="GitHub" target="_blank">
+      <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://www.behance.net/luanaoliveira232" aria-label="Behance" target="_blank">
+      <i class="fa-brands fa-behance"></i>
+    </a>
+  </div>
+
+  <a href="https://drive.google.com/file/d/1p5N7wV9euu4VVg09eBo0V0c9mk8OdEAO/view?usp=drive_link"
+     target="_blank"
+     class="btn-primary">
+     Download CV
+  </a>
+
+</div>
+          </div>
+          
+
+          <div class="hero-photo">
+            <img
+              src="./assets/perfil.jpg"
+              alt="Foto de inspiração para o perfil"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section section-gray">
+  <div class="container about-modern">
+
+    <div class="about-left">
+
+      <div class="about-photo-wrapper">
+        <img
+          src="./assets/perfill4.jpeg"
+          alt="Foto Luana Oliveira"
+        >
+
+        <div class="about-badge">
+          <span class="dot"></span>
+          Disponível para<br>novos projetos
+        </div>
+      </div>
+
+    </div>
+
+    <div class="about-right">
+
+      <h2>Sobre <span>Mim</span></h2>
+
+      <p>
+        Sou desenvolvedora Front-End e UX/UI Designer em formação, com foco na criação de interfaces digitais modernas e funcionais.
+      </p>
+
+      <p>
+        Tenho conhecimentos em HTML, CSS, JavaScript e Figma, aplicados em projetos práticos que conectam design, tecnologia e usabilidade.
+      </p>
+
+      <p>
+        Valorizo a atenção aos detalhes, a organização e a experiência do usuário em cada etapa do desenvolvimento.
+      </p>
+
+      <div class="about-info">
+
+        <div class="info-box">
+          <i class="ph-medal"></i>
+          <span>+1 ano de experiência</span>
+        </div>
+
+        <div class="info-box">
+          <i class="ph-code"></i>
+          <span>Projetos reais</span>
+        </div>
+
+        <div class="info-box">
+          <i class="ph-rocket-launch"></i>
+          <span>Aprendizado contínuo</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="servicos" class="section section-wwhite">
+  <div class="container">
+    <h2>Serviços</h2>
+
+    <div class="services-grid">
+
+      <!-- CARD 1 -->
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fa-solid fa-laptop-code"></i>
+        </div>
+
+        <h3>Landing Pages & Websites</h3>
+
+        <p>
+          Criação de landing pages e websites modernos, responsivos e alinhados às necessidades do negócio, 
+          garantindo uma experiência digital clara e profissional.
+
+        </p>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+        </div>
+
+        <h3>Interfaces Mobile</h3>
+
+        <p>
+          Desenvolvimento de interfaces mobile com foco em usabilidade, 
+          experiência do usuário e navegação intuitiva para diferentes dispositivos.
+        </p>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fa-solid fa-code"></i>
+        </div>
+
+        <h3>Desenvolvimento Front-End</h3>
+
+        <p>
+          Transformação de layouts em interfaces responsivas 
+          utilizando HTML, CSS e JavaScript.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+      <section id="skills" class="section section-white">
+  <div class="container">
+    <h2>Skills</h2>
+
+    <div class="skills-grid" translate="no">
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/figma--v1.png" alt="figma--v1"/>
+        <span>Figma</span>
+      </div>
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/html-5--v1.png" alt="html-5--v1"/>
+        <span>HTML</span>
+      </div>
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/css3.png" alt="css3"/>
+        <span>CSS</span>
+      </div>
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/javascript--v1.png" alt="javascript--v1"/>
+        <span>JavaScript</span>
+      </div>
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/adobe-photoshop--v1.png" alt="adobe-photoshop--v1"/>
+        <span>Photoshop</span>
+      </div>
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/trello.png" alt="trello"/>
+        <span>Trello</span>
+      </div>
+
+
+        <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/notion--v1.png" alt="notion--v1"/>
+        <span>Notion</span>
+      </div>
+
+
+      <div class="skill-item">
+        <img width="48" height="48" src="https://img.icons8.com/color/48/wordpress.png" alt="wordpress"/>
+        <span>WordPress</span>
+      </div>
+
+
+      <div class="skill-item">
+        <img width="45" height="45" src="https://img.icons8.com/ios-filled/50/github.png" alt="github"/>
+        <span>GitHub</span>
+      </div>
+
+      <div class="skill-item">
+        <img width="10" height="10" src="./assets/miro.svg"  alt="miro"/>
+        <span>Miro</span>
+      </div>
+
+ 
+    </div>
+  </div>
+</section>
+
+      <section id="projetos" class="section section-gray">
+  <div class="container">
+    <h2>Projetos</h2>
+
+    <div class="projects-grid">
+
+      <!-- Projeto 01 -->
+      <article class="project-card">
+        <img src="./assets/Capa · Headspace clássica.png" alt="Redesign site Headspace" class="project-image">
+          <h3>Redesign site Headspace</h3>
+
+      <div class="project-tech">
+        <img width="24" height="24" src="https://img.icons8.com/color/48/figma--v1.png" alt="figma--v1"/>
+    </div>
+
+  <a href="https://www.figma.com/design/NsP2D5c0H4jdePLG6u6UrG/Headspace-Redesign?node-id=27-206&p=f&t=JOBBp9G6CgjjoSy2-0" target="_blank" rel="noopener noreferrer" class="project-button">
+    <span>Ver projeto</span>
+     <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+  </a>
+</article>
+
+      <!-- Projeto 02 -->
+       <article class="project-card">
+        <img src="./assets/Capa PIN3.png" alt="E-commerce mobile" class="project-image">
+        <h3>Redesign app Pinterest.</h3>
+        <div class="project-tech">
+        <img width="24" height="24" src="https://img.icons8.com/color/48/figma--v1.png" alt="figma--v1"/>
+    </div>
+        <a href="https://www.figma.com/design/3dAqYyJWSBMJwwsxjzWurH/Pinterest?node-id=1-41&p=f&t=CtjKVsJ5D367MQkh-0" target="_blank" rel="noopener noreferrer" class="project-button">
+          <span>Ver projeto</span>
+     <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </article>
+      
+
+      <!-- Projeto 03 -->
+      <article class="project-card">
+        <img src="./assets/Nexatrack · Capa do projeto.png" alt="Dashboard UX" class="project-image">
+        <h3>Landing Page Nexatrack</h3>
+        <div class="project-tech">
+  <img src="https://img.icons8.com/color/48/figma--v1.png" alt="Figma" title="Figma">
+</div>
+
+        <a href="https://www.figma.com/design/7hWNMZhzAIrTrkrWzqi7O3/Projeto---Nexatrack%E2%84%A2--Completo---Copy-?node-id=2023-412&p=f&t=EvscCOUpQ8ZfIkLc-0" target="_blank" rel="noopener noreferrer" class="project-button">
+          <span>Ver projeto</span>
+     <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </article>
+
+
+      <!-- Projeto 04 -->
+      <article class="project-card">
+        <img src="./assets/file cover Apopt.jpg" alt="Dashboard UX" class="project-image">
+        <h3>Landing Page Pet Adopt</h3>
+        <div class="project-tech">
+  <img src="https://img.icons8.com/color/48/figma--v1.png" alt="Figma" title="Figma">
+  <img src="https://img.icons8.com/color/48/html-5--v1.png" alt="HTML" title="HTML">
+  <img src="https://img.icons8.com/color/48/css3.png" alt="CSS" title="CSS">
+  <img src="https://img.icons8.com/color/48/javascript--v1.png" alt="JavaScript" title="JavaScript">
+</div>
+
+        <a href="https://luuaoliveira.github.io/landing-page-pet-adopt/" target="_blank" rel="noopener noreferrer" class="project-button">
+          <span>Ver projeto</span>
+     <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </article>
+
+      
+
+      <!--
+      <article class="project-card">
+        <img src="./assets/Mockup 30.png" alt="Site institucional" class="project-image">
+        <h3>Projeto 04</h3>
+        <p>Site institucional com identidade visual clean.</p>
+        <a href="https://seu-projeto4.com" target="_blank" rel="noopener noreferrer" class="project-button">
+          Ver projeto
+        </a>
+      </article>
+
+      
+      <article class="project-card">
+        <img src="./assets/Mockup 30.png" alt="Aplicação web" class="project-image">
+        <h3>Projeto 05</h3>
+        <p>Aplicação web com componentes reutilizáveis.</p>
+        <a href="https://seu-projeto5.com" target="_blank" rel="noopener noreferrer" class="project-button">
+          Ver projeto
+        </a>
+      </article>
+
+      <!-
+      <article class="project-card">
+        <img src="./assets/minimalistic-business-card-mockup.png" alt="Onboarding SaaS" class="project-image">
+        <h3>Projeto 06</h3>
+        <p>Redesign de fluxo de onboarding em SaaS.</p>
+        <a href="https://seu-projeto6.com" target="_blank" rel="noopener noreferrer" class="project-button">
+          Ver projeto
+        </a>
+      </article>-->
+
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section section-white">
+  <div class="container contact-wrapper">
+
+    <!-- TEXTO TOPO -->
+    <div class="contact-header">
+      <h2>Contato</h2>
+      <p>
+        Tem um projeto em mente? Vamos trabalhar juntos!
+      </p>
+    </div>
+
+    <div class="contact-content">
+
+      <!-- LADO ESQUERDO -->
+      <div class="contact-info">
+        <div class="info-item">
+          <div class="icon">
+            <i class="fa-brands fa-linkedin"></i>
+          </div>
+          <div>
+            <h4>LinkedIn</h4>
+            <p>Veja mais</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div>
+            <h4>Email</h4>
+            <p>Fale comigo</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div>
+            <h4>Localização</h4>
+            <p>Brasil</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FORMULÁRIO -->
+      <form method="post" id="contactForm" class="contact-form">
+        <h3>Envie uma mensagem</h3>
+
+        <input type="text" name="name" id="name" placeholder="Seu nome..." required>
+        <input type="email" name="email" id="email" placeholder="Seu email..." required>
+        <textarea name="message" id="message" placeholder="Digite sua mensagem..." required></textarea>
+
+        <button type="submit" id="submit-button" class="btn-primary">
+          Enviar Mensagem <i class="fa-solid fa-location-arrow"></i>
+        </button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+  
+<!--<section id="contato" class="section section-white">
+        <div class="container contact">
+          <h2>Contato</h2>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="tel:+5500000000000">Telefone</a>
+            <a href="mailto:seuemail@exemplo.com">E-mail</a>
+          </div>
+        </div>
+      </section> -->
+
+      <button id="scrollTopBtn" aria-label="Voltar ao topo">
+  <span class="arrow-up"></span>
+</button>
+
+
+    </main>
+
+    <footer class="footer section-gray">
+      <div class="container">
+        <p>© 2026 Feito por Luana | Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+    <script src="translate.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </body>
+</html>
